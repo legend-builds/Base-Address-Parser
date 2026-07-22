@@ -4,7 +4,7 @@ A standalone Java utility designed to quickly validate and analyze hex-encoded E
 
 ## 🛠️ Features
 - **Regex Validation:** Instantly validates checksum formats and string lengths for L2 chains.
-- **EVM Compatible:** Fully supports address structures for Base, Ethereum, and other EVM networks..
+- **EVM Compatible:** Fully supports address structures for Base, Ethereum, and other EVM networks...
 
 ## 🚀 Quick Start
 
